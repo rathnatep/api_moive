@@ -3,13 +3,36 @@
     "id": 1,
     "title": "Inception",
     "genre": ["Action", "Sci-Fi"],
-    "timeShow": ["2:00 AM", "4:00 AM", "6:00 AM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 148,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 2"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["1:00 PM", "4:00 PM"]
+    },
+        {
+      "day": "Tuesday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Dom Cobb is a master thief who enters dreams to steal secrets, but his past has left him a fugitive. He’s offered a chance at redemption: instead of stealing, he must plant an idea into a powerful heir’s mind—an almost impossible task. With a team of specialists, Cobb navigates a complex dream world while confronting his own subconscious, especially memories of his late wife. Success means the perfect crime, but a dangerous, unpredictable enemy threatens their mission. Ultimately, Cobb must face both external and internal obstacles to reclaim his life.",
     "synopsis": "Dom Cobb, a skilled extractor who enters dreams to steal secrets, is hired by Saito to perform 'inception': plant an idea into the mind of heir Robert Fischer. Cobb assembles a team—Arthur, Ariadne, Eames, and Yusuf—and navigates a multi-layered dream to influence Fischer while confronting projections of his deceased wife, Mal. The mission faces chaos, including near-death experiences and Limbo, where Cobb reconciles with his guilt. The team executes synchronized 'kicks' to return to reality, successfully planting the idea in Fischer's mind. Cobb finally reunites with his children, leaving the question of reality unresolved but finding personal closure.",
     "poster": "/static/images/Inception.jpg"
@@ -18,13 +41,28 @@
     "id": 2,
     "title": "The Dark Knight",
     "genre": ["Action", "Thriller"],
-    "timeShow": ["12:00 PM", "3:00 PM", "6:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 152,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 3"],
+    "schedule": [
+    {
+      "day": "Tuesday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Tuesday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "In Gotham, Batman, Lieutenant James Gordon, and District Attorney Harvey Dent work to dismantle organized crime, but their plans are disrupted by the emergence of the chaotic criminal mastermind, the Joker. The Joker spreads anarchy across the city, targeting both Gotham's citizens and Dent personally, forcing Batman to confront his own limits and improve his technology. As the Joker escalates his attacks, Gotham descends into panic, while Batman navigates a personal and moral struggle to stop him. Ultimately, the battle tests the boundaries between heroism and vengeance, with Gotham's fate hanging in the balance.",
     "synopsis": "In Gotham, a criminal mastermind known as the Joker emerges, creating chaos and targeting Batman, Harvey Dent, and the city's criminal underworld. Batman, with allies Lieutenant Gordon and District Attorney Dent, works to stop the Joker while uncovering mob corruption and protecting the city. The Joker manipulates events to turn Dent into the vengeful Two-Face, causing devastation and personal loss, including the death of Rachel Dawes. Batman ultimately stops the Joker and rescues hostages, but takes responsibility for Two-Face's crimes to preserve Dent's heroic image. Gotham loses its symbol of hope, while Batman becomes an outlaw, with the city unaware of his true sacrifices.",
     "poster": "/static/images/DarkKnight.jpg"
@@ -33,13 +71,28 @@
     "id": 3,
     "title": "Avengers: Endgame",
     "genre": ["Action", "Adventure", "Sci-Fi"],
-    "timeShow": ["1:00 PM", "4:00 PM", "7:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 181,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 2", "Hall 4"],
+    "schedule": [
+    {
+      "day": "Wednesday",
+      "date": "24 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Wednesday",
+      "date": "24 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "After Thanos wipes out half of all life, the Avengers are left scattered and devastated. With the help of remaining allies, they reunite to reverse his actions and restore the universe. Facing their greatest battle yet, the team must put aside differences, make sacrifices, and confront Thanos in a final showdown to bring back those they lost and restore balance.",
     "synopsis": "After Thanos wipes out half of all life in the universe, the remaining Avengers and their allies struggle to cope with the devastation. When Scott Lang (Ant-Man) escapes the Quantum Realm, the team discovers a way to travel through time to retrieve the Infinity Stones and undo Thanos' snap. They embark on a daring 'Time Heist,' facing personal sacrifices and confronting their failures. In the final battle, Tony Stark wields the Infinity Stones to defeat Thanos and his army, sacrificing himself to save the universe. The vanished are restored, and Steve Rogers passes the mantle of Captain America to Sam Wilson.",
     "poster": "/static/images/Endgame.jpg"
@@ -48,13 +101,28 @@
     "id": 4,
     "title": "Titanic",
     "genre": ["Romance", "Drama"],
-    "timeShow": ["11:00 AM", "2:00 PM", "5:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 195,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 3"],
+    "schedule": [
+    {
+      "day": "Thuesday",
+      "date": "25 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Thuesday",
+      "date": "25 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Rose DeWitt Bukater, a young aristocrat, feels trapped in an engagement to the wealthy but controlling Caledon Hockley while aboard the RMS Titanic. She meets Jack Dawson, a poor artist, and they fall in love despite social differences. When the ship strikes an iceberg, Jack and Rose struggle to survive the sinking. Many years later, an elderly Rose recounts her experience, revealing her romance, survival, and the story of the Heart of the Ocean diamond to a treasure-hunting crew.",
     "synopsis": "In 1996, treasure hunter Brock Lovett explores the wreck of the RMS Titanic searching for the Heart of the Ocean diamond. He discovers a sketch of a nude woman wearing the diamond, leading 101-year-old Rose Dawson Calvert to reveal herself as the woman in the drawing. Rose recounts her experiences aboard the Titanic in 1912: her engagement to the wealthy but controlling Caledon Hockley, her romance with Jack Dawson, a poor artist, and the ship's tragic sinking. Rose survives the disaster, keeping the diamond, and later drops it into the ocean, symbolizing her life inspired by love and freedom.",
     "poster": "/static/images/Titanic.jpg"
@@ -63,13 +131,28 @@
     "id": 5,
     "title": "Avatar",
     "genre": ["Action", "Adventure", "Fantasy"],
-    "timeShow": ["10:00 AM", "1:00 PM", "4:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 162,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 2", "Hall 4"],
+    "schedule": [
+    {
+      "day": "Friday",
+      "date": "26 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Friday",
+      "date": "26 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Paraplegic Marine Jake Sully takes his deceased brother's place on a mission to the lush alien world of Pandora. Using a genetically engineered Na'vi 'avatar', he learns about the native tribe and their culture, falling in love with Neytiri. As humans attempt to exploit Pandora's resources, Jake must choose between following orders and defending the world he has come to call home.",
     "synopsis": "In 2154, paraplegic Marine Jake Sully takes his deceased brother's place in the Avatar Program to explore the lush, hazardous moon Pandora, inhabited by the native Na'Vi. Tasked with gathering intelligence for the Resources Development Administration (RDA) to mine valuable Unobtanium, Jake gradually bonds with the Na'Vi and falls in love with Neytiri. Torn between loyalty to his mission and protecting the world he has grown to cherish, Jake joins the Na'Vi in a battle against the RDA to save Pandora. With the help of the planet's interconnected life force, Eywa, he defeats the humans, permanently transfers his consciousness into his avatar, and begins a new life with the Na'Vi.",
     "poster": "/static/images/Avatar.jpg"
@@ -78,13 +161,28 @@
     "id": 6,
     "title": "The Godfather",
     "genre": ["Crime", "Drama"],
-    "timeShow": ["12:00 PM", "3:00 PM", "6:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 175,
     "rating": "R",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 2"],
+    "schedule": [
+    {
+      "day": "Sartuday",
+      "date": "27 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Sartuday",
+      "date": "27 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "The aging patriarch of the Corleone mafia family, Don Vito Corleone, strives to protect his family's legacy in New York. When a rival seeks to enter the drug trade and requests Vito's influence, the Don refuses, setting off a violent chain of events. His youngest son, Michael, a decorated war hero who initially wants nothing to do with the family's criminal empire, is gradually pulled into the world of organized crime. As Michael takes charge, he faces the moral and violent realities of the family business, ultimately leading a ruthless campaign to secure the Corleone family's power.",
     "synopsis": "In the aftermath of Vito Corleone surviving an assassination attempt, the Corleone family is thrust into a violent struggle for control over New York's criminal underworld. Michael, initially reluctant to join the family business, becomes increasingly entangled in mafia warfare after killing drug lord Sollozzo and corrupt police captain McCluskey. While Sonny is brutally murdered, Michael flees to Sicily, marries Apollonia, and suffers further tragedy when she is killed by a car bomb. Vito negotiates peace with rival families to end the war and ensures Michael’s safe return. As the 1950s unfold, Michael consolidates power, assumes leadership of the Corleone empire, and oversees the family’s expansion into Las Vegas. Following Vito’s death, Michael orchestrates a calculated revenge, eliminating rival dons, traitorous capos, and enemies involved in Sonny’s death, all while maintaining the facade of family devotion. By the end, Michael solidifies his position as Don Corleone, embracing the ruthless responsibilities of his inheritance and cementing his authority over the family empire.",
     "poster": "/static/images/Godfather.jpg"
@@ -93,13 +191,28 @@
     "id": 7,
     "title": "Joker",
     "genre": ["Crime", "Drama", "Thriller"],
-    "timeShow": ["1:00 PM", "4:00 PM", "7:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 122,
     "rating": "R",
     "language": ["English"],
-    "theatre": ["Hall 3", "Hall 4"],
+    "schedule": [
+    {
+      "day": "Sunday",
+      "date": "28 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Sunday",
+      "date": "28 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Arthur Fleck, a struggling party clown and aspiring stand-up comedian, lives a lonely and impoverished life with his ailing mother in Gotham City. Mocked and mistreated by society, Arthur's mental health deteriorates as he discovers dark truths about his past. Isolated and shunned, he gradually descends into madness, ultimately embracing his violent alter ego, the Joker, and emerging as a chaotic force in the city.",
     "synopsis": "In 1981 Gotham City, Arthur Fleck (Joaquin Phoenix), a mentally ill and impoverished party clown, struggles to care for his ailing mother, Penny, while facing constant ridicule and marginalization from society. Dependent on social services for his medication and struggling with uncontrollable laughter due to a neurological disorder, Arthur is fired from his job and bullied on the streets. He forms a fragile relationship with his neighbor Sophie, idolizes talk show host Murray Franklin, and dreams of being a stand-up comedian. After a subway incident where he kills three men in self-defense, Arthur begins to embrace chaos and becomes a symbol of revolt against Gotham's elite. Discovering painful truths about his mother and himself, Arthur fully transforms into his alter ego, the Joker. He murders those who wronged him, confronts Murray on live television, and incites riots across the city. The film ends with Arthur fully embracing his new identity, leaving a trail of violence as Gotham descends into anarchy.",
     "poster": "/static/images/Joker.jpg"
@@ -108,13 +221,28 @@
     "id": 8,
     "title": "Interstellar",
     "genre": ["Adventure", "Drama", "Sci-Fi"],
-    "timeShow": ["11:00 AM", "2:00 PM", "5:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 169,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 4"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "29 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "29 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "In a future where Earth is becoming uninhabitable due to crop failures and environmental collapse, ex-NASA pilot Joseph Cooper becomes humanity's last hope. Leaving behind his children, Cooper joins a team of scientists on a daring mission through a wormhole to search for a new habitable planet. Faced with the challenges of interstellar travel, time dilation, and cosmic mysteries, Cooper must make impossible choices to ensure the survival of the human race, even at the cost of never seeing his family again.",
     "synopsis": "In the near future, Earth is collapsing due to crop failures and environmental disasters. Former NASA pilot Joseph Cooper, now a farmer, discovers a secret NASA base after mysterious gravitational signals lead him there. NASA, led by Professor Brand, recruits Cooper to pilot the spacecraft Endurance on a mission through a wormhole to locate a habitable planet for humanity, leaving his children behind. Cooper joins Brand's daughter Amelia and a team of scientists to explore three potential planets orbiting the black hole Gargantua. On Miller’s water world, massive tidal waves and extreme time dilation cost the team years. Mann’s icy planet proves inhospitable, and its deceitful inhabitant endangers Cooper and the mission. In a desperate maneuver, Cooper and TARS enter Gargantua’s black hole to collect crucial data, leading Cooper into a tesseract where he transmits the information to his adult daughter Murphy via gravity. Murphy uses the data to complete the gravity equation, allowing humanity to escape Earth. Cooper awakens on a space station near Saturn, reunited with the now-elderly Murphy, and sets off to join Amelia on Edmunds’ planet, ensuring the survival of the human race.",
     "poster": "/static/images/Interstellar.jpg"
@@ -123,13 +251,28 @@
     "id": 9,
     "title": "Black Panther",
     "genre": ["Action", "Adventure", "Sci-Fi"],
-    "timeShow": ["12:00 PM", "3:00 PM", "6:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 134,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 2", "Hall 3"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "After the death of his father, T'Challa returns to Wakanda, a hidden and technologically advanced African nation, to assume the throne as king. However, his leadership is challenged by an old enemy, Erik Killmonger, who threatens both Wakanda and the world. To protect his country and people, T'Challa must embrace his role as the Black Panther, rally his allies—including the Dora Milaje, his sister Shuri, and CIA agent Everett K. Ross—and confront his foes in a battle that will determine the future of Wakanda.",
     "synopsis": "Centuries ago, five African tribes warred over a meteorite containing Vibranium, giving rise to the first Black Panther who united Wakanda. In the present day, following King T'Chaka's death, his son T'Challa returns home to Wakanda to assume the throne. T'Challa faces challenges to his leadership from the Jabari Tribe and from Erik 'Killmonger' Stevens, the son of T'Chaka's brother N'Jobu, who seeks revenge and the throne. T'Challa, aided by Nakia, Shuri, Okoye, and CIA agent Everett Ross, must protect Wakanda from Killmonger's plans to distribute Vibranium weapons globally. After being resurrected with the heart-shaped herb and supported by Wakanda's allies, T'Challa defeats Killmonger in combat, honors his choice to die free, and reveals Wakanda's true nature to the world while establishing outreach initiatives to help others.",
     "poster": "/static/images/BlackPanther.jpg"
@@ -138,13 +281,28 @@
     "id": 10,
     "title": "Spider-Man: No Way Home",
     "genre": ["Action", "Adventure", "Fantasy"],
-    "timeShow": ["10:00 AM", "1:00 PM", "4:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 148,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 4"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "After Peter Parker's identity as Spider-Man is revealed, he asks Doctor Strange for help to make everyone forget. The spell goes wrong, breaking the multiverse and bringing villains from other worlds into his reality. Peter must face Green Goblin, Doctor Octopus, Electro, Sandman, and Lizard, while learning the true responsibilities of being Spider-Man and protecting those he loves.",
     "synopsis": "After Peter Parker's identity as Spider-Man is exposed, he asks Doctor Strange for a spell to make everyone forget. The spell goes wrong, pulling in villains from other universes, including Green Goblin, Doctor Octopus, Electro, Sandman, and Lizard. Peter works with alternate versions of Spider-Man to cure the villains, but in the process, Aunt May is killed. To protect the multiverse, Peter asks Strange to erase everyone’s memory of him, forcing him to start over while embracing his role as Spider-Man.",
     "poster": "/static/images/Spiderman.jpg"
@@ -153,13 +311,28 @@
     "id": 11,
     "title": "The Matrix",
     "genre": ["Action", "Sci-Fi"],
-    "timeShow": ["9:00 AM", "12:00 PM", "3:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 136,
     "rating": "R",
     "language": ["English"],
-    "theatre": ["Hall 2", "Hall 4"],
+    "schedule": [
+    {
+      "day": "Tuesday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Tuesday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Neo, a computer programmer living a double life as a hacker, discovers that the world he knows is a simulated reality controlled by intelligent machines harvesting human energy. Recruited by Morpheus and Trinity, he learns to manipulate the Matrix and faces the choice of embracing his role as 'The One' to save humanity and challenge the system controlling reality.",
     "synopsis": "Thomas Anderson, a computer programmer living a double life as hacker Neo, discovers that the reality he knows is a simulated world called the Matrix, controlled by intelligent machines harvesting human energy. Recruited by Morpheus and Trinity, Neo is unplugged from the Matrix and trained to manipulate its rules. As he confronts the sentient programs known as Agents and navigates a dangerous, simulated reality, Neo learns to embrace his potential as 'The One' destined to liberate humanity. In the climax, he realizes his powers, defeats Agent Smith, and pledges to show the imprisoned humans the truth about their world.",
     "poster": "/static/images/Matrix.jpg"
@@ -168,13 +341,28 @@
     "id": 12,
     "title": "Fight Club",
     "genre": ["Drama", "Thriller"],
-    "timeShow": ["2:00 PM", "5:00 PM", "8:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 139,
     "rating": "R",
     "language": ["English"],
-    "theatre": ["Hall 3", "Hall 5"],
+    "schedule": [
+    {
+      "day": "Tuesday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Tuesday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "An insomniac office worker, struggling with his mundane life, attends support groups to cope with his emotional unrest. He meets the enigmatic Tyler Durden, a rebellious soap maker, and together they form an underground fight club as a way for men to release frustration and reclaim control. What begins as a secret outlet for male aggression quickly escalates into a nationwide movement and an anarchistic rebellion against consumer culture. As the narrator becomes increasingly entangled with Tyler's philosophy, he faces shocking revelations about identity, power, and the consequences of unchecked chaos.",
     "synopsis": "A disillusioned, insomniac office worker struggling with his mundane life finds temporary relief by attending support groups for the terminally ill. His routine is disrupted when he meets Marla Singer and Tyler Durden. After his apartment mysteriously explodes, he moves in with Tyler, and the two form an underground fight club, offering men a way to release frustration. The club evolves into 'Project Mayhem,' a nationwide anarchist movement. The narrator discovers Tyler is his split personality and confronts him, shooting himself to regain control. The film ends with the narrator and Marla holding hands as the bombs detonate, destroying financial buildings.",
     "poster": "/static/images/FightClub.jpg"
@@ -183,13 +371,28 @@
     "id": 13,
     "title": "Forrest Gump",
     "genre": ["Drama", "Romance"],
-    "timeShow": ["10:00 AM", "1:00 PM", "4:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 142,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 2"],
+    "schedule": [
+    {
+      "day": "Tuesday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Tuesday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Forrest Gump is a kind-hearted man from Alabama with a below-average IQ, who lives an extraordinary life filled with remarkable experiences. From his childhood struggles and friendship with Jenny to becoming a college football star, serving heroically in Vietnam, starting a successful shrimp business, and influencing popular culture, Forrest’s life intersects with major events and historical figures of the 20th century. Despite all his achievements, his heart remains devoted to Jenny, his childhood love, and the story ultimately follows his enduring hope and innocence as he navigates life’s challenges and searches for love, meaning, and purpose.",
     "synopsis": "In 1981, Forrest Gump sits at a bus stop in Savannah, Georgia, and recounts his extraordinary life to strangers. Born in Greenbow, Alabama, with a below-average IQ and leg braces, Forrest grows up under the guidance of his devoted mother and befriends Jenny Curran. Despite his physical and intellectual challenges, he becomes a college football star, serves heroically in Vietnam, earns the Medal of Honor, and develops a talent for ping-pong, eventually participating in international diplomacy. He invests in a shrimping business, creates a successful company with his friend Lieutenant Dan, and influences popular culture. Throughout his life, Forrest’s love for Jenny remains constant. They eventually marry and have a son, Forrest Jr., but Jenny dies soon after. Forrest raises their child and reflects on the unpredictability and wonder of life.",
     "poster": "/static/images/ForrestGump.jpg"
@@ -198,13 +401,28 @@
     "id": 14,
     "title": "The Lion King",
     "genre": ["Animation", "Adventure", "Drama"],
-    "timeShow": ["11:00 AM", "2:00 PM", "5:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 118,
     "rating": "PG",
     "language": ["English"],
-    "theatre": ["Hall 2", "Hall 3"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Young lion prince Simba is destined to become king of the Pride Lands, but his jealous uncle Scar orchestrates the death of Simba's father, Mufasa, forcing Simba to flee into exile. Growing up away from his homeland with new friends Timon and Pumbaa, Simba adopts a carefree life under the motto 'Hakuna Matata.' When his past resurfaces and his childhood friend Nala urges him to return, Simba confronts Scar, reclaims his rightful place as king, and restores balance to the Pride Lands.",
     "synopsis": "Simba, a young lion prince and heir to the Pride Lands, is manipulated by his jealous uncle Scar, who orchestrates the death of Simba's father, Mufasa, and convinces Simba he is to blame. Simba flees into exile, where he grows up with Timon and Pumbaa, living a carefree life under the motto 'Hakuna Matata.' As an adult, Simba learns from his friends and the spirit of his father that he must return home. He confronts Scar, reclaims the throne, restores the Pride Lands, and continues the circle of life as king alongside his queen, Nala.",
     "poster": "/static/images/LionKing.jpg"
@@ -213,13 +431,28 @@
     "id": 15,
     "title": "Frozen",
     "genre": ["Animation", "Family", "Fantasy"],
-    "timeShow": ["9:00 AM", "12:00 PM", "3:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 109,
     "rating": "PG",
     "language": ["English"],
-    "theatre": ["Hall 3", "Hall 5"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "22 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "When Elsa's magical powers accidentally trap the kingdom of Arendelle in eternal winter, fearless Anna sets off on a perilous journey to find her sister. Alongside rugged mountaineer Kristoff, his loyal reindeer Sven, and the comedic snowman Olaf, Anna braves harsh conditions, mystical creatures, and magical challenges to save the kingdom. Meanwhile, Elsa struggles to control her icy abilities, fearing she is becoming a danger to those she loves. Ultimately, the sisters must reconcile their bond to restore summer and harmony to Arendelle.",
     "synopsis": "Princess Elsa of Arendelle possesses magical powers to create ice and snow, but struggles to control them. After accidentally harming her sister Anna as children, Elsa is isolated and grows fearful of her own abilities. On her coronation day, Elsa's powers are revealed to the kingdom, forcing her to flee and inadvertently plunging Arendelle into eternal winter. Fearless Anna sets off on a perilous journey with Kristoff, his reindeer Sven, and the talking snowman Olaf to find Elsa and end the winter. Along the way, Anna is accidentally frozen by Elsa's magic and can only be saved by an act of true love. In the end, Anna sacrifices herself to save Elsa, breaking the curse, restoring summer, and reconciling the sisters. Elsa learns that love can control her powers, and peace returns to Arendelle.",
     "poster": "/static/images/Frozen.jpg"
@@ -228,13 +461,28 @@
     "id": 16,
     "title": "The Avengers",
     "genre": ["Action", "Adventure", "Sci-Fi"],
-    "timeShow": ["2:00 PM", "5:00 PM", "8:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 143,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 4"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Nick Fury assembles Earth's mightiest heroes—Iron Man, Captain America, Thor, Hulk, Black Widow, and Hawkeye—to stop Loki and his alien army from conquering Earth. The team must overcome their differences and work together to save humanity.",
     "synopsis": "Loki, the Asgardian prince, steals the Tesseract and allies with the Chitauri to conquer Earth. In response, S.H.I.E.L.D. director Nick Fury activates the Avengers Initiative, assembling Iron Man, Captain America, Thor, Hulk, Black Widow, and Hawkeye. After Loki manipulates events to sow chaos, killing Agent Coulson and attacking the Avengers’ Helicarrier, the team must overcome their differences and unite. Loki opens a portal above New York City to summon the Chitauri invasion, but the Avengers rally, fighting to protect civilians and close the portal. Iron Man destroys the Chitauri’s lead ship with a missile, Thor returns Loki and the Tesseract to Asgard, and Earth is saved. The film ends with the Avengers prepared to respond whenever the world needs them again.",
     "poster": "/static/images/Avengers.jpg"
@@ -243,13 +491,28 @@
     "id": 17,
     "title": "Dune",
     "genre": ["Sci-Fi", "Adventure", "Drama"],
-    "timeShow": ["12:00 PM", "3:00 PM", "6:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 155,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 2", "Hall 3"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Paul Atreides, a gifted young man destined for greatness, travels with his family to the desert planet Arrakis after his father accepts stewardship of the planet. Arrakis is the only source of the universe's most valuable substance, the spice, which extends life and enhances human abilities. As rival forces, including the vengeful House Harkonnen, clash over control of the spice, Paul must confront danger, prophecy, and his own fears to protect his family and secure his destiny. Only those who master their fear can survive the harsh desert and the violent struggle for power.",
     "synopsis": "In the year 10191, Duke Leto of House Atreides is assigned by the Emperor to govern Arrakis, a desert planet and the sole source of the valuable spice that enhances vitality and enables interstellar navigation. Leto relocates with his family, including his son Paul, who possesses extraordinary potential due to his Bene Gesserit heritage. The Atreides face hidden threats from the vengeful House Harkonnen and the Emperor's Sardaukar troops, who plot to retake the planet. Amid assassination attempts, political intrigue, and the deadly desert environment, Paul and his mother Lady Jessica escape into the deep desert. There, they encounter the native Fremen, who recognize Paul as a prophesied figure. After surviving treacherous conditions and confronting a Fremen warrior in ritual combat, Paul is accepted into the Fremen tribe. Guided by visions and a sense of destiny, Paul prepares to fulfill his role in shaping the future of Arrakis and its people, realizing that this is only the beginning of his journey.",
     "poster": "/static/images/Dune.jpg"
@@ -258,13 +521,28 @@
     "id": 18,
     "title": "Guardians of the Galaxy",
     "genre": ["Action", "Adventure", "Sci-Fi"],
-    "timeShow": ["11:00 AM", "2:00 PM", "5:00 PM"],
-    "date": ["15 July 2025"],
     "onShowing": true,
     "duration": 121,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 5"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "23 Dec 2025",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Peter Quill, a.k.a. Star-Lord, steals a mysterious orb and becomes the target of the deadly villain Ronan the Accuser. To stop Ronan from using its immense power to destroy the galaxy, Quill teams up with a group of unlikely misfits—Gamora, Drax, Rocket, and Groot. Together, they must learn to work as a team, embracing their differences to save the universe from annihilation.",
     "synopsis": "In 1988, after his mother's death, young Peter Quill is abducted from Earth by the Ravagers, a group of space pirates led by Yondu Udonta. Twenty-six years later, Quill steals a mysterious orb on the planet Morag, drawing the attention of the fanatical Kree warlord Ronan the Accuser. To stop Ronan from using the orb's immense power to destroy planets, Quill forms an uneasy alliance with Gamora, Rocket, Groot, and Drax. Together, they escape imprisonment, confront Ronan, and defeat him on his flagship Dark Aster, ultimately saving Xandar and securing the Infinity Stone for the Nova Corps. The group, now known as the Guardians of the Galaxy, leave to continue their adventures, with Quill discovering he is only half-human and finally cherishing his mother's final gift.",
     "poster": "/static/images/Guardians.jpg"
@@ -273,13 +551,28 @@
     "id": 19,
     "title": "John Wick",
     "genre": ["Action", "Thriller"],
-    "timeShow": ["10:00 AM", "1:00 PM", "4:00 PM"],
-    "date": ["15 July 2025"],
-    "onShowing": true,
+    "onShowing": false,
     "duration": 101,
     "rating": "R",
     "language": ["English"],
-    "theatre": ["Hall 2", "Hall 4"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "05 Jan 2026",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "05 Jan 2026",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "John Wick, a retired hitman mourning the death of his wife, finds solace in a dog she left him. When local criminals break into his home, steal his car, and kill the dog, John is pulled back into the criminal underworld he had left behind. Fueled by grief and vengeance, he unleashes his lethal skills to hunt down those responsible, confronting former allies and enemies alike. The story explores themes of loss, revenge, and the strict codes of the assassin world, showcasing John's relentless determination and the deadly consequences of crossing him.",
     "synopsis": "In New York City, John Wick grieves the death of his wife Helen, who left him a beagle puppy to help cope with her loss. When a group of Russian gangsters led by Iosef Tarasov kills the puppy and steals John's car, he is forced back into the criminal underworld he had left. John recovers weapons and gold coins from his hidden stash and begins hunting down those responsible. As Viggo Tarasov, Iosef's father, puts a bounty on him and enlists killers including Marcus and Ms. Perkins, John systematically eliminates Viggo's forces, destroys his criminal cache, and ultimately kills Iosef. In a final confrontation, John mortally wounds Viggo, adopts a new pit bull puppy, and begins a tentative return to life outside revenge.",
     "poster": "/static/images/JohnWick.jpg"
@@ -288,13 +581,28 @@
     "id": 20,
     "title": "La La Land",
     "genre": ["Romance", "Drama", "Music"],
-    "timeShow": ["9:00 AM", "12:00 PM", "3:00 PM"],
-    "date": ["15 July 2025"],
-    "onShowing": true,
+    "onShowing": false,
     "duration": 128,
     "rating": "PG-13",
     "language": ["English"],
-    "theatre": ["Hall 1", "Hall 3"],
+    "schedule": [
+    {
+      "day": "Monday",
+      "date": "05 Jan 2026",
+      "hall": "Hall 2",
+      "type": "2D",
+      "price": 5.0,
+      "times": ["10:00 AM", "1:00 PM", "4:00 PM"]
+    },
+    {
+      "day": "Monday",
+      "date": "05 Jan 2026",
+      "hall": "Hall 3",
+      "type": "3D",
+      "price": 8.0,
+      "times": ["2:00 PM", "5:00 PM", "8:00 PM"]
+    }
+  ],
     "summary": "Sebastian, a passionate jazz pianist, and Mia, an aspiring actress, meet in Los Angeles while pursuing their dreams. As they fall in love, they inspire and support each other, but the demands of their careers and personal ambitions create challenges that test their relationship. Their romance explores the delicate balance between love and ambition, showing how following one’s dreams can both unite and pull apart two people deeply connected by passion.",
     "synopsis": "In Los Angeles, aspiring actress Mia and jazz musician Sebastian meet in unexpected ways and gradually form a romantic connection while pursuing their individual dreams. Mia struggles with auditions and the difficulties of breaking into acting, while Sebastian fights to maintain his passion for jazz and open his own club. As their careers advance, tensions arise: Sebastian joins a pop band for steady income, and Mia faces setbacks with her play. Despite their love, ambitions pull them apart. Eventually, Mia lands a breakthrough audition thanks to Sebastian’s encouragement. Five years later, Mia is a famous actress, married with a child, and visits Sebastian’s jazz club. They share a bittersweet moment, imagining what their life together could have been, before parting with mutual respect and lingering affection.",
     "poster": "/static/images/LaLaLand.jpg"
